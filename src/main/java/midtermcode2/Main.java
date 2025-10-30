@@ -8,12 +8,11 @@ package midtermcode2;
  *
  * @author eduardovaldez
  */
-public class main {
+public class Main {
 
     public static void main(String[] args) {
         
         System.out.println("Midterm Git Test rev 4");
     }
-    
     
 }
